@@ -1,0 +1,170 @@
+/* Page defaults */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f5f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Collection background and title */
+main {
+  width: 90%;
+  margin: 1vw auto 0;
+  background: #361606;
+  color: #fffdf7;
+  padding-top: 3vw;
+  padding-right: 2vw;
+  padding-bottom: 4vw;
+  padding-left: 4vw;
+}
+
+h1 {
+  font: normal 5.75vw/1.033 Georgia, serif;
+  text-align: center;
+  margin: 0 0 3.9vw;
+}
+
+.collection {
+  display: grid;
+  grid-template-columns: 40% 56.2%;
+  align-items: end;
+}
+
+/* Bookshelf */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    width: fit-content;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+nav img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 8vw;
+}
+
+nav button:hover {
+    transform: translateY(-15px);
+}
+
+nav button[aria-pressed="true"] {
+    transform: translateY(-15px);
+    filter: drop-shadow(0 0 4px #fff);
+}
+
+
+button {
+  background: none;
+  color: inherit;
+  font: inherit;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+article {
+  text-align: center;
+  height: 650px;
+  min-height: 0;
+  margin-left: 6vw;
+  padding: 2vw 1vw;
+  overflow-y: auto;
+}
+
+#wheatley {
+    background-color: #9a100f;
+}
+
+#horton {
+    background-color: #233445;
+}
+
+#harper {
+    background-color: #59562b;
+}
+
+#hughes {
+    background-color: #604b69;
+}
+
+
+h2{
+    font-family: 'Tangerine', cursive;
+    font-size: 3vw;
+    font-weight: normal;
+    text-decoration: none;
+    color: white;
+}
+
+h2 a{
+    font-family: 'Tangerine', cursive;
+    font-size: 4vw;
+    font-weight: normal;
+    text-decoration: none;
+    color: white;
+}
+
+a:hover, footer button {
+  text-decoration: underline;
+}
+
+blockquote {
+    margin: 1vw 0 0;
+    color: inherit;
+    font-family: Georgia, serif;
+    line-height: 1;
+    text-align: center;
+}
+
+blockquote p {
+    margin: 0;
+    white-space: pre-line;
+    font-size: 1.4vw;
+}
+
+blockquote p + p {
+    margin-top: 1.25em;
+}
+
+/* Reset button */
+footer {
+  text-align: center;
+  color: #4c3528;
+  margin: 4vw auto;
+  width: 90%;
+  line-height: 1.6;
+}
+
+
+#horton-excerpt {
+  margin-top: 2vw;
+  display: block;
+  font: normal 1.5vw Georgia, serif;
+}
+
+#harper-excerpt {
+  margin-top: 7.2vw;
+  display: block;
+  font: normal 1.5vw Georgia, serif;
+}
+
+#hughes-excerpt {
+  margin-top: 15.1vw;
+  display: block;
+  font: normal 1.5vw Georgia, serif;
+}
